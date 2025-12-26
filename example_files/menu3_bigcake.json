@@ -1,0 +1,474 @@
+{
+  "_id": {
+    "$oid": "66211e3108313def71a37ceb"
+  },
+  "nombre": "bigcacke-1",
+  "descripcion": "sucursal en cocha",
+  "sistema_pago": {
+    "nombre": "VERIPAGOS",
+    "qr": {
+      "password": "?a5f0XgDXV",
+      "secret": "24c83fa1-c779-46b8-9b6a-f4539b49bb8f",
+      "usuario": "LitoSRL"
+    }
+  },
+  "sistema_pos_info": {
+    "apiurl": "https://beta.kraken.bo:8050",
+    "branchId": "f815e9fe-be06-4e27-8c91-a6a9b700e72f",
+    "password": "soportebairu",
+    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiaWdjYWtlMUBiYWlydS5pbyIsImF1dGgiOiJST0xFX0FETUlOX1NBTEUiLCJjb21wYW55SWQiOiIxOWJmZWI1My02NTRmLTRhYTgtOWJiYy1lZTk5N2RiZjA1NjQiLCJjb21wYW55TmFtZSI6IkxVSVMgQ0FSTE9TIFRFUkFOIEFSWkFCRSIsImN1cnJlbmN5TmFtZSI6IkJvbGl2aWFubyIsImN1cnJlbmN5U3ltYm9sIjoiQnMuIiwiZXhwIjoxNzE1OTkxNzgyfQ.RVX06-q6SQJRV39iNxnRhYOhK6ETDurmlcs-S9IKgyYKURoMHv862NtSID4pu9FhydViSEv60XOHUU7Rd9gfhQ",
+    "username": "bigcake1@bairu.io"
+  },
+  "negocio_id": {
+    "$oid": "66211e2108313def71a37cdd"
+  },
+  "sistema_pos_id": {
+    "$oid": "6566476f0043599f85bf7641"
+  },
+  "createdAt": {
+    "$date": "2024-04-18T13:20:49.141Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-17T16:06:45.875Z"
+  },
+  "menu": {
+    "categorias": [
+      {
+        "idSistema": "f83b2f28-e72b-4f3c-894b-016d654d23d0",
+        "nombre": "BUBBLE FRUITS",
+        "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+        "mostrar": true,
+        "subcategorias": [
+          {
+            "nombre": "SANDIA",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "6b072355-b20d-4eb5-8aa5-e99a6aa52218",
+                "nombre": "SANDIA CON AGUA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "<p>Delicioso jugo de sandia fresca con agua o leche a elecci&oacute;n, puedes combinarlo con tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8ae"
+                }
+              },
+              {
+                "idSistema": "6639c564-8065-4703-b570-ccb352bf1d2d",
+                "nombre": "SANDIA CON LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "<p>Delicioso jugo de sandia fresca con agua o leche a elecci&oacute;n, puedes combinarlo con tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8af"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8ad"
+            }
+          },
+          {
+            "nombre": "CAMU CAMU",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "26e0c3e5-ceda-4097-8641-9d7d6902ab00",
+                "nombre": "CAMU CAMU CON AGUA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "<p>Jugo de fruta natural camu camu alto en vitamina c con agua o leche a elecci&oacute;n combinalo con tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b1"
+                }
+              },
+              {
+                "idSistema": "f888a967-2bb2-44fd-81d3-335717b036a5",
+                "nombre": "CAMU CAMU CON LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "<p>Jugo de fruta natural camu camu alto en vitamina c con agua o leche a elecci&oacute;n combinalo con tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b2"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8b0"
+            }
+          },
+          {
+            "nombre": "MANGO",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "b44e75fa-a96c-40b9-81f1-139a3e86cb25",
+                "nombre": "MANGO CON AGUA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "<p>Jugo de fruta natural y fresca con agua o leche a elecci&oacute;n, tambi&eacute;n puedes elegir la consistencia liquida o frappe, agrega tus toppings favoritos!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b4"
+                }
+              },
+              {
+                "idSistema": "25757520-c058-455d-b4ce-74ae6a2f8243",
+                "nombre": "MANGO CON LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "<p>Jugo de fruta natural y fresca con agua o leche a elecci&oacute;n, tambi&eacute;n puedes elegir la consistencia liquida o frappe, agrega tus toppings favoritos!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b5"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8b3"
+            }
+          },
+          {
+            "nombre": "PIÑA",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "23522ca9-f1b6-4f05-abec-bb602e01f93e",
+                "nombre": "PIÑA CON LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "<p>Jugo de pi&ntilde;a natural con leche y tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b7"
+                }
+              },
+              {
+                "idSistema": "78c0d908-5843-4896-86ab-7e62f0bb262d",
+                "nombre": "PIÑA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "<p>Jugo de fruta natural y fresca con agua o leche a elecci&oacute;n, tambi&eacute;n puedes elegir la consistencia liquida o frappe, agrega tus toppings favoritos!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8b8"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8b6"
+            }
+          },
+          {
+            "nombre": "COCO ",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "a24e3ffc-9ca5-48e6-8879-28ca58998113",
+                "nombre": "COCO CON AGUA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "<p>Jugo de coco natural con agua elige la preparaci&oacute;n que mas te guste frappe o liquido y agrega tu topping favorito!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8ba"
+                }
+              },
+              {
+                "idSistema": "e00efc79-1a06-495f-88b8-ea759f787240",
+                "nombre": "COCO CON LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "<p>Jugo de coco natural con leche a elecci&oacute;n, tambien elige tu preparaci&oacute;n, frappe o liquido mas tus toppings favoritos!</p>",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8bb"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8b9"
+            }
+          }
+        ],
+        "_id": {
+          "$oid": "66478095e01b1dccb082c8ac"
+        }
+      },
+      {
+        "idSistema": "50cc6d97-3b60-4411-a9b3-a8a99711a1dc",
+        "nombre": "MILK BUBBLE",
+        "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+        "mostrar": true,
+        "subcategorias": [
+          {
+            "idSistema": "GENERAL",
+            "nombre": "MILK BUBBLE",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "339b2f62-dd70-4c43-81a2-901824aab217",
+                "nombre": "COCOTARO",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Combinación de Taro y jugo de coco con leche vegetal + toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8be"
+                }
+              },
+              {
+                "idSistema": "b947e291-37ec-46a5-abab-d5073b396761",
+                "nombre": "MATCHA COCO",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Combinacion de Té matcha y coco con leche vegetal y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8bf"
+                }
+              },
+              {
+                "idSistema": "9d72f291-321d-416d-9d82-dd5308201e7a",
+                "nombre": "DULCE DE LECHE",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Combinación de dulce de leche y café fresco de grano con leche vegetal + toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c0"
+                }
+              },
+              {
+                "idSistema": "b4d3bad8-fdc4-4d04-8504-783a6754fe69",
+                "nombre": "MILKMOCA",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Combinación de café de grano con leche natural y chocolate semi amargo + toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c1"
+                }
+              },
+              {
+                "idSistema": "6e13e522-aa6a-4168-915c-2dfbfeca7359",
+                "nombre": "COCOBOM",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Combinación de chocolate, jugo de coco natural y leche vegetal + toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c2"
+                }
+              },
+              {
+                "idSistema": "6355dfc0-d770-45b0-9ac4-356b91fb284f",
+                "nombre": "TARO",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 24,
+                "descripcion": "Bebida exotica en base a tuberculo asiatico de taro y topping ",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c3"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8bd"
+            }
+          }
+        ],
+        "_id": {
+          "$oid": "66478095e01b1dccb082c8bc"
+        }
+      },
+      {
+        "idSistema": "188888ab-ca87-4e2f-afef-6b4dbcd148d3",
+        "nombre": "BUBBLE TEA",
+        "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+        "mostrar": true,
+        "subcategorias": [
+          {
+            "idSistema": "GENERAL",
+            "nombre": "BUBBLE TEA",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "d95b6ac8-81dc-4448-b39d-241ec60f908d",
+                "nombre": "Bubble tea Pasión ",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "Infusión de té combinado de mango, maracuyá y piña con trozos de fruta natural y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c6"
+                }
+              },
+              {
+                "idSistema": "76b3f521-29a5-43b8-82af-d55396a41966",
+                "nombre": "Bubble tea de Frutos verdes",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "Infusión de té de frutos verdes con trozos de fruta natural y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c7"
+                }
+              },
+              {
+                "idSistema": "40d94e7c-5f67-4802-a048-1b706d1b2c7c",
+                "nombre": "Bubble tea Té negro",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "Infusión de té negro asam con trozos de fruta natural y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c8"
+                }
+              },
+              {
+                "idSistema": "83a38dda-92aa-4ffd-8aa2-d34894846eba",
+                "nombre": "Bubble tea Frutos rojos",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 20,
+                "descripcion": "Infusión de te de frutos rojos con trozos de frutilla natural y toppings ",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8c9"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8c5"
+            }
+          }
+        ],
+        "_id": {
+          "$oid": "66478095e01b1dccb082c8c4"
+        }
+      },
+      {
+        "idSistema": "9927396e-d350-4220-beb1-76d369c1ec12",
+        "nombre": "MILKTEA",
+        "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+        "mostrar": true,
+        "subcategorias": [
+          {
+            "idSistema": "GENERAL",
+            "nombre": "MILKTEA",
+            "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+            "mostrar": true,
+            "productos": [
+              {
+                "idSistema": "5262b4ad-2afe-41dc-93d0-db65da493fc2",
+                "nombre": "Clasico negro",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "Infusión de té negro con leche vegetal jalea especial y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8cc"
+                }
+              },
+              {
+                "idSistema": "e64c56a6-aeee-4695-9a21-bd4f8afcf855",
+                "nombre": "Pasión",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "Infusión de té de pasión con leche vegetal jalea especial y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8cd"
+                }
+              },
+              {
+                "idSistema": "6562a2f5-c49d-465c-94c6-199c4c4ac283",
+                "nombre": "Matcha",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "Infusión de té matcha con leche vegetal jalea especial y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8ce"
+                }
+              },
+              {
+                "idSistema": "c9bbabe3-1081-4254-a874-261cb228ccce",
+                "nombre": "CHAI",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "Infusión de té chai con leche vegetal jalea especial y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8cf"
+                }
+              },
+              {
+                "idSistema": "7f71b886-c27d-4200-9697-b1d0741aeb73",
+                "nombre": "Frutos rojos",
+                "imagen": "https://res.cloudinary.com/bairu/image/upload/v1694708967/Bairu/no-image_o8z0f1.jpg",
+                "precio": 22,
+                "descripcion": "Infusión de té de frutos rojos con leche vegetal jalea especial y toppings",
+                "mostrar": true,
+                "opcionesMenu": [],
+                "_id": {
+                  "$oid": "66478095e01b1dccb082c8d0"
+                }
+              }
+            ],
+            "_id": {
+              "$oid": "66478095e01b1dccb082c8cb"
+            }
+          }
+        ],
+        "_id": {
+          "$oid": "66478095e01b1dccb082c8ca"
+        }
+      }
+    ],
+    "_id": {
+      "$oid": "66478095e01b1dccb082c8ab"
+    },
+    "createdAt": {
+      "$date": "2024-05-17T16:06:45.875Z"
+    },
+    "updatedAt": {
+      "$date": "2024-05-17T16:06:45.875Z"
+    }
+  }
+}

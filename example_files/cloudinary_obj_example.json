@@ -1,0 +1,22 @@
+{
+  "asset_id": "02241d12138490edb58f9cfbe4e6da9b",
+  "public_id": "olympic_flag/Prueba",
+  "version": 1713358672,
+  "version_id": "4f61d89aa95d65d8aecab154a69f6bde",
+  "signature": "7a9c64c993d97dfb13d7d05facd65a7a95897d63",
+  "width": 4272,
+  "height": 2848,
+  "format": "jpg",
+  "resource_type": "image",
+  "created_at": "2024-04-17T12:57:52Z",
+  "tags": [],
+  "bytes": 2678479,
+  "type": "upload",
+  "etag": "7f9b962756ce7880affab2641c7a17de",
+  "placeholder": false,
+  "url": "http://res.cloudinary.com/dxpckmptt/image/upload/v1713358672/olympic_flag/Prueba.jpg",
+  "secure_url": "https://res.cloudinary.com/dxpckmptt/image/upload/v1713358672/olympic_flag/Prueba.jpg",
+  "folder": "olympic_flag",
+  "original_filename": "Olympic_flag",
+  "api_key": "239388448647812"
+}
